@@ -24,30 +24,6 @@ The program processes five artificial bacterial isolate sequences and one refere
 - FASTA sequence format
 - Pairwise sequence alignment
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-## Usage
-
-Run the program:
-
-```bash
-python main.py
-```
-
-Make sure `bacterial_isolates.fasta` is in the same directory as `main.py`.
-
 ## Dataset
 
 The project contains five artificial bacterial isolate sequences and one reference gene sequence.
